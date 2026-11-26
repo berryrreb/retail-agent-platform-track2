@@ -1,0 +1,16 @@
+{
+  "tools": [
+    {
+      "name": "get_capability_map",
+      "description": "BORRADOR INCOMPLETO DE SOFÍA: Consulta capacidades retail (desalineado con server_draft.py y faltan 4 herramientas del dominio).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "domain": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  ]
+}
