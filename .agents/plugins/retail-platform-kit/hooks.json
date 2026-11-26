@@ -1,0 +1,42 @@
+{
+  "handoff-context-injector": {
+    "enabled": true,
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python3 ./scripts/session_handoff.py",
+        "timeout": 10
+      }
+    ]
+  },
+  "arb-safety-and-spec-gate": {
+    "enabled": true,
+    "PreToolUse": [
+      {
+        "matcher": "run_command|write_file|edit_file|write_to_file|replace_file_content",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ./scripts/pre_tool_guardrail.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  },
+  "mcp-contract-drift-detector": {
+    "enabled": true,
+    "PostToolUse": [
+      {
+        "matcher": "write_file|edit_file|write_to_file|replace_file_content",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ./scripts/contract_drift_check.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

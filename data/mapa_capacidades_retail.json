@@ -1,0 +1,141 @@
+{
+  "version": "v3.0-agent-platform-2026-11",
+  "anillos_transversales": [
+    "BI & Analytics (Informa sobre BigQuery Serverless)",
+    "Gemini Enterprise Agent Platform (Razona, Descubre en Agent Registry, Protege con Model Armor y Orquesta vía A2A bajo L0-L4)",
+    "Operaciones y Sistemas Core (Ejecuta vía Servidores MCP de Dominio)"
+  ],
+  "reglas_arquitectura_psa": {
+    "seccion_5_2_infraestructura": [
+      "Gemini Enterprise Agent Platform — Agent Runtime en us-west1 (Hosting serverless administrado de agentes con OpenTelemetry nativo)",
+      "Agent Platform Sessions & Memory Bank en us-west1 (Estado conversacional y memoria continua con revisiones)",
+      "Google Cloud Agent Registry en us-west1 (Catálogo gobernado de Agentes, Servidores MCP toolspec.json y SkillRevisions)",
+      "Cloud Run en us-west1 con --min-instances=0 (Servidor MCP remoto Streamable HTTP y Portal Web ligero)",
+      "BigQuery Serverless en us-west1 (Catálogos oficiales, bitácora idempotente y cola_aprobaciones_l4)"
+    ],
+    "seccion_5_4_redes_seguridad_y_gateway": [
+      "Model Armor Regional (modelarmor.us-west1.rep.googleapis.com) + Sensitive Data Protection / Cloud DLP Avanzado",
+      "Horizonte 1 (Sandbox Compartido Ágil): Cloud Run IAM OIDC Machine-to-Machine + header_provider en Agent Registry",
+      "Horizonte 2 (Escala Empresarial): Google Cloud Agent Gateway (AGENT_TO_ANYWHERE con protocolo MCP default-deny + IAP) y/o Apigee X",
+      "Cloud Load Balancing + Cloud Armor (Protección perimetral del portal)"
+    ]
+  },
+  "dominios": {
+    "Expansion": {
+      "exposicion_inicial": "Lectura + evaluación técnica vía Agente A2A (L0-L2; ampliaciones CAPEX > $1.5M MXN escalan a L4)",
+      "sistemas_core": ["SIO-Expansion", "GIS-Predios", "GestorObraCivil"],
+      "capacidades_n2": [
+        {
+          "nombre": "Apertura de tiendas y factibilidad física",
+          "capacidades_n3": [
+            "Validación de piso de venta, cuarto frío, góndolas y acometida eléctrica",
+            "Seguimiento del proyecto de apertura y detección de bloqueos entre obra y abasto",
+            "Estimación preliminar de equipamiento de refrigeración y fast food"
+          ]
+        }
+      ]
+    },
+    "Cadena de Suministro": {
+      "exposicion_inicial": "Lectura + ejecución acotada (L0-L3)",
+      "sistemas_core": ["WMS-CEDIS", "TMS-Ruteo", "MotorAbastoInicial"],
+      "capacidades_n2": [
+        {
+          "nombre": "Abasto inicial y sincronización CEDIS",
+          "capacidades_n3": [
+            "Cálculo de ventana de surtido inicial para apertura de tienda",
+            "Detección de excepciones de inventario en CEDIS regional",
+            "Priorización de ruteo de entrega inicial"
+          ]
+        }
+      ]
+    },
+    "Mercaderias": {
+      "exposicion_inicial": "Lectura + propuesta (L0-L1)",
+      "sistemas_core": ["PlanogramasCore", "MaestroArticulos"],
+      "capacidades_n2": [
+        {
+          "nombre": "Planogramación y surtido por segmento",
+          "capacidades_n3": [
+            "Asignación de tramos de góndola, exhibidores y puertas de cuarto frío",
+            "Matriz de surtido por segmento maestro (Barrio Competido, Hogar, Comida)"
+          ]
+        }
+      ]
+    },
+    "Operaciones": {
+      "exposicion_inicial": "Lectura + escritura reversible (L0-L2)",
+      "sistemas_core": ["PortalTienda", "POS-Config", "ChecklistOperativo"],
+      "capacidades_n2": [
+        {
+          "nombre": "Habilitación operativa de tienda y Foodservice",
+          "capacidades_n3": [
+            "Checklist de recepción operativa de tienda y alta de terminales POS",
+            "Habilitación de muebles de café, fast food y control de cadena de frío"
+          ]
+        }
+      ]
+    },
+    "Servicios": {
+      "exposicion_inicial": "Lectura + propuesta con doble aprobación (L0-L4)",
+      "sistemas_core": ["SwitchCorresponsalias", "MotorPagosServicios", "MPE"],
+      "capacidades_n2": [
+        {
+          "nombre": "Corresponsalías y medios de pago electrónicos",
+          "capacidades_n3": [
+            "Conciliación asistida con corresponsales bancarios",
+            "Atención de disputas con redacción obligatoria de PAN vía Cloud DLP"
+          ]
+        }
+      ]
+    },
+    "Administracion y Finanzas": {
+      "exposicion_inicial": "Lectura + propuesta. NUNCA autónomo (L4 — Propose & Approve)",
+      "sistemas_core": ["ERP-Financiero", "ControlPresupuestalCAPEX", "TesoreriaCore"],
+      "capacidades_n2": [
+        {
+          "nombre": "Contabilidad, conciliación ERP y autorización CAPEX/OPEX",
+          "capacidades_n3": [
+            "Preparación de pólizas de ajuste contable en cola de aprobación humana L4",
+            "Autorización de presupuesto tecnológico y CAPEX de expansión (> $1,500,000 MXN exige aprobación L4)"
+          ]
+        }
+      ]
+    },
+    "Ventas": {
+      "exposicion_inicial": "Solo lectura (L0-L1)",
+      "sistemas_core": ["JournalPOS", "AuditoriaEfectivo"],
+      "capacidades_n2": [
+        {
+          "nombre": "Ejecución de venta y arqueos",
+          "capacidades_n3": [
+            "Análisis de desviaciones de venta y efectivo en punto de venta"
+          ]
+        }
+      ]
+    },
+    "B2C y canales digitales": {
+      "exposicion_inicial": "Lectura + escritura reversible (L0-L2)",
+      "sistemas_core": ["AppLealtad", "OMS-Delivery", "RetailMediaAdServer"],
+      "capacidades_n2": [
+        {
+          "nombre": "Ordenamiento digital, lealtad y retail media",
+          "capacidades_n3": [
+            "Resolución de incidencias de última milla y personalización de promociones"
+          ]
+        }
+      ]
+    },
+    "Recursos Humanos": {
+      "exposicion_inicial": "Lectura sensible con DLP + escritura reversible (L1-L2)",
+      "sistemas_core": ["HCMPersonas", "TurnosTienda"],
+      "capacidades_n2": [
+        {
+          "nombre": "Plantilla operativa de tienda",
+          "capacidades_n3": [
+            "Asignación de líder y plantilla inicial para apertura de nueva tienda"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "moneda": "MXN",
+  "version": "2026.11-track2",
+  "umbral_capex_l4_mxn": 1500000,
+  "roles": {
+    "arquitecto_soluciones": {
+      "nombre": "Arquitecto de Soluciones Empresariales",
+      "area": "Arquitectura Empresarial",
+      "negocio": "TI Corporativo",
+      "tarifa_base_mensual": 96000
+    },
+    "ai_platform_engineer": {
+      "nombre": "AI / Agent Platform Engineer (ADK, Agent Runtime & A2A)",
+      "area": "Plataforma de Interconexión IA",
+      "negocio": "Plataforma Digital",
+      "tarifa_base_mensual": 94000
+    },
+    "backend_mcp_sr": {
+      "nombre": "Desarrollador Backend Sr (Servidores MCP & Agent Registry)",
+      "area": "Ingeniería de Dominio",
+      "negocio": "Operaciones & Sistemas Core",
+      "tarifa_base_mensual": 78000
+    },
+    "ai_security_risk": {
+      "nombre": "Especialista AI Security, Model Armor & DLP",
+      "area": "Seguridad de la Información",
+      "negocio": "Gobierno y Riesgo",
+      "tarifa_base_mensual": 92000
+    },
+    "data_knowledge_steward": {
+      "nombre": "Data & Knowledge Steward (BigQuery / Embeddings)",
+      "area": "Datos y Analítica (BI & Analytics)",
+      "negocio": "Datos Corporativos",
+      "tarifa_base_mensual": 75000
+    },
+    "qa_agentops": {
+      "nombre": "Ingeniero QA, Evaluación Continua (adk eval) & AgentOps",
+      "area": "Calidad y SRE",
+      "negocio": "TI Corporativo",
+      "tarifa_base_mensual": 64000
+    },
+    "product_owner_dominio": {
+      "nombre": "Technical Product Owner (TPO) de Dominio",
+      "area": "Producto Digital",
+      "negocio": "Operaciones / Expansión",
+      "tarifa_base_mensual": 84000
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "tools": [
+    {
+      "name": "example_governed_tool",
+      "description": "Descripción clara del propósito de negocio, dominio propietario y nivel de riesgo L0-L4.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Consulta o identificador sanitizado"
+          },
+          "idempotency_key": {
+            "type": "string",
+            "description": "Clave única obligatoria en operaciones >= L2 para evitar duplicados"
+          }
+        },
+        "required": ["query"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+# Entornos virtuales y caché Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Variables de entorno y credenciales locales (NUNCA versionar llaves ni IDs sensibles)
+.env
+.env.*
+!.env.example
+*credentials*.json
+*service-account*.json
+*.pem
+*.key
+
+# Artefactos temporales de empaquetado de Skills / Agent Runtime
+dist/
+build/
+*.zip
+.adk/
+deployment_metadata.json
+
+# Sistema operativo e IDEs
+.DS_Store
+.vscode/
+.idea/

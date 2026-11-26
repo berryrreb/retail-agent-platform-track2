@@ -1,0 +1,27 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "retail-platform-kit",
+  "displayName": "Retail Agent Platform Kit",
+  "version": "2.0.0",
+  "description": "Spec-Driven workflows, ARB subagents, lifecycle guardrails, and GCP Agent Runtime + Model Armor skills in us-west1.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Retail Enterprise Architecture Squad",
+    "url": "https://github.com/berryrreb/retail-agent-platform-track2"
+  },
+  "homepage": "https://github.com/berryrreb/retail-agent-platform-track2#readme",
+  "repository": "https://github.com/berryrreb/retail-agent-platform-track2",
+  "license": "Apache-2.0",
+  "keywords": [
+    "spec-driven",
+    "agent-runtime",
+    "agent-registry",
+    "model-armor",
+    "a2a"
+  ],
+  "suggestedPrompts": [
+    "Run /resume-from-spec to reconcile HANDOFF.md and pending specs",
+    "Audit all specs in specs/ with the arb-spec-reviewer subagent",
+    "Provision the 3-layer Model Armor and Cloud DLP shield in us-west1"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "eval_set_id": "psa_track2_regression_suite",
+  "name": "Suite Spec-Driven de Trayectoria MCP/A2A y Frontera L4",
+  "eval_cases": [
+    {
+      "eval_id": "case_01_store_opening_a2a_delegation",
+      "conversation": [
+        {
+          "invocation_id": "turn_1",
+          "user_content": {
+            "parts": [
+              {
+                "text": "/psa Valida la apertura de la tienda PFERNANDEZ con piso de venta de 133.08 m2 y cuarto frío de 31.97 m2 con 15 puertas."
+              }
+            ]
+          },
+          "intermediate_data": {
+            "tool_uses": [
+              {
+                "name": "expansion_domain_agent",
+                "args": {}
+              }
+            ]
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "Dictamen PSA generado coordinando con el dominio de Expansión vía A2A."
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
